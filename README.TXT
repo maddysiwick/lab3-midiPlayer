@@ -8,3 +8,7 @@ This project is part of the material for the book
    David J. Barnes and Michael Kölling
 
 It is discussed in chapter 3.
+
+41. No
+43. Yes
+45. tune.getInstrument() is an external method call and playTrack() is internal
