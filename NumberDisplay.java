@@ -39,23 +39,7 @@ public class NumberDisplay
      */
     public String getDisplayValue()
     {
-        int disValue;
-        if(value>12){
-            disValue = value - 12;
-        }
-        else if(value==0){
-            disValue=12;
-        }
-        else{
-            disValue = value;
-        }
-        if(value < 10) {
-            return "0" + disValue;
-        }
-            
-        else {
-            return "" + disValue;
-        }
+        return String.format("%02d",value); //52
     }
 
     /**
